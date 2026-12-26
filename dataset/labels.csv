@@ -1,0 +1,16 @@
+nama_file,subset,label,jenis_kayu,kondisi_cahaya
+cahaya_alami_normal_01.jpg,pengembangan,normal,jati,alami
+cahaya_lampu_normal_01.jpg,pengembangan,normal,jati,lampu_dalam_ruang
+cahaya_redup_normal_01.jpg,pengembangan,normal,jati,redup
+cahaya_alami_normal_02.jpg,pengembangan,normal,jati,alami
+cahaya_alami_retak_01.jpg,pengembangan,retak,jati,alami
+cahaya_lampu_retak_01.jpg,pengembangan,retak,jati,lampu_dalam_ruang
+cahaya_redup_retak_01.jpg,pengembangan,retak,jati,redup
+cahaya_alami_berlubang_01.jpg,pengembangan,berlubang,jati,alami
+cahaya_lampu_berlubang_01.jpg,pengembangan,berlubang,jati,lampu_dalam_ruang
+cahaya_redup_berlubang_01.jpg,pengembangan,berlubang,jati,redup
+cahaya_alami_normal_03.jpg,uji,normal,jati,alami
+cahaya_lampu_retak_02.jpg,uji,retak,jati,lampu_dalam_ruang
+cahaya_lampu_retak_03.jpg,uji,retak,jati,lampu_dalam_ruang
+cahaya_alami_berlubang_02.jpg,uji,berlubang,jati,alami
+cahaya_alami_berlubang_03.jpg,uji,berlubang,jati,alami
